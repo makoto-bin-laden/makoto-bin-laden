@@ -1,4 +1,4 @@
-I'm learning C++ and I like game dev with Godot
+I like game dev with Godot :3
 
 <!--
 **makoto-bin-laden/makoto-bin-laden** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
